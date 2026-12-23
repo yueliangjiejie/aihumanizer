@@ -910,6 +910,11 @@ body {
 .aih-tablewrap {
   overflow-x: auto;
   margin-top: 8px;
+  /* The container is a fit-content grid item (auto margins defeat stretch),
+     so a wide table's min-content would stretch the whole page past a phone
+     viewport. Size containment zeroes this wrapper's intrinsic contribution;
+     the table then scrolls inside its own box. */
+  contain: inline-size;
 }
 .aih-table {
   width: 100%;
