@@ -86,6 +86,18 @@ body {
   padding-inline: 24px;
 }
 
+/* One content edge: main is the kit's lines grid (app/frame.css), whose
+   feature column keeps the frame's gutter (17px at phone width) around its
+   children, while the header's and footer's containers sit on the full width
+   with 24px padding — so the page body drifted 17px right of the chrome. Give
+   the page container the full column and an explicit width (auto margins size
+   a grid item to fit-content, defeating stretch): 24px edge on a phone, the
+   1120px centred line on desktop, exactly where the header and footer read. */
+main > .aih-container {
+  grid-column: full;
+  width: 100%;
+}
+
 /* Skip link */
 .aih-skip {
   position: absolute;
