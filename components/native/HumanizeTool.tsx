@@ -193,6 +193,7 @@ export default function HumanizeTool({ strings: t }: { strings: UiStrings }) {
           id={draftId}
           ref={draftBox}
           className="aih-textarea"
+          data-tool-input="draft"
           value={draft}
           onChange={(event) => {
             setDraft(event.target.value);
@@ -220,6 +221,8 @@ export default function HumanizeTool({ strings: t }: { strings: UiStrings }) {
           <button
             type="submit"
             className="aih-action"
+            data-jtbd-action
+            data-tool-primary
             aria-disabled={phase !== "working" && !ready ? "true" : undefined}
           >
             {actionLabel}
@@ -246,7 +249,14 @@ export default function HumanizeTool({ strings: t }: { strings: UiStrings }) {
           </div>
         ) : null}
         {phase === "success" && result ? (
-          <div className="aih-result" ref={resultBox} role="region" aria-label={t.resultAria}>
+          <div
+            className="aih-result"
+            ref={resultBox}
+            role="region"
+            aria-label={t.resultAria}
+            data-tool-output
+            data-state="success"
+          >
             <div className="aih-result-head">
               <h2 className="aih-result-title">{t.resultHeading}</h2>
               <span className="aih-result-meta" aria-live="polite">

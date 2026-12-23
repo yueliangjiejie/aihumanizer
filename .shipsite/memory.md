@@ -17,6 +17,7 @@ _(none yet)_
 _(none yet)_
 
 ## Open issues
+- 2026-12-23 · 设计阶段遗留的首页渲染缺口已关闭：首轮构建（run_7e771eff-42b）已在 1440 与 390 真实渲染并人工查看首页与定价页，工具 ready/working/success/again/over/error 全态截图核对过；后续运行无需再补这次渲染验证。 — why: 设计阶段 owner 浏览器渲染全程不可用（cloud_browser_held），首屏只做过源码级验证；构建运行补上了真实渲染，未发现溢出、遮挡，390 宽所有区块对齐页面 x=24 边缘。 (from run_7e771eff-42b)
 - 2026-12-23 · Aihumanizer 设计阶段 render_draft/browse 全程不可用（站长 Cloudflare 浏览器成本停用），首屏仅经 self_check_draft 源码级验证、未经真实渲染；后续构建或评审运行应先补一次首页渲染（桌面+手机，ready/working/rewrite-ready 三态）。 — why: owner_browser_unavailable:cloud_browser_held 持续整个设计阶段；未渲染的草稿可能藏有 measured_broken 级问题（溢出、遮挡）。 (from run_23cfbffa-60f-design)
 
 ## Lessons

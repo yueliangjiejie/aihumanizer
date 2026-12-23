@@ -632,6 +632,7 @@ main > .aih-container {
   font-weight: 600;
   text-decoration: underline;
   padding: 12px 4px;
+  cursor: pointer;
 }
 
 /* Footer */

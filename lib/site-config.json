@@ -919,7 +919,40 @@
       ]
     }
   ],
-  "toolSpecs": [],
+  "toolSpecs": [
+    {
+      "id": "humanize-free",
+      "title": "Humanize AI text",
+      "jtbd": "Paste an AI-sounding draft and get a natural rewrite you can copy, all in your browser.",
+      "inputs": [
+        {
+          "id": "draft",
+          "kind": "text",
+          "label": "Paste your AI draft",
+          "required": true,
+          "multiline": true
+        }
+      ],
+      "output": {
+        "label": "Humanized text"
+      },
+      "acceptance": [
+        {
+          "id": "sample-draft-rewrites",
+          "expectedState": "success",
+          "given": {
+            "draft": "In today's fast-paced digital landscape, it is important to note that leveraging innovative solutions can significantly enhance various aspects of your business operations. Furthermore, by utilizing cutting-edge technologies, organizations are able to streamline their workflows and achieve unprecedented levels of efficiency. In conclusion, it is crucial to remember that embracing change is not merely an option, but rather a necessity in order to thrive in an ever-evolving marketplace. Ultimately, businesses that successfully adapt will undoubtedly position themselves for sustained growth and long-term success."
+          },
+          "expect": [
+            { "kind": "non-empty" }
+          ]
+        }
+      ],
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The free rewrite runs entirely in the visitor's browser; the draft never leaves the device. A cloud run sends the input to the site's server and it is kept 7 days."
+    }
+  ],
   "runtimeRequirements": {
     "requiresCapability": true,
     "requiredCapabilityOperations": [
@@ -929,13 +962,6 @@
     "requiresBilling": false
   },
   "publicSalesAllowed": false,
-  "freeFirstLaunch": {
-    "reason": "no_domain",
-    "deferred": [
-      "own_domain",
-      "google_sign_in"
-    ]
-  },
   "runtimePrivacy": {
     "analytics": "aggregate",
     "requiresConsent": false
@@ -1135,5 +1161,12 @@
       ]
     }
   ],
-  "footerNote": "Aihumanizer is an independent site and is not affiliated with any AI provider or detector. Rewrites are editorial help; we never guarantee any detector result."
+  "footerNote": "Aihumanizer is an independent site and is not affiliated with any AI provider or detector. Rewrites are editorial help; we never guarantee any detector result.",
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
+    ]
+  }
 }
