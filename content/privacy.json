@@ -1,0 +1,53 @@
+{
+  "title": "Privacy Policy – Aihumanizer",
+  "description": "How Aihumanizer handles your text: the free rewrite runs in your browser and uploads nothing; a cloud rewrite sends your input to the site's server to produce the result.",
+  "h1": "Privacy Policy",
+  "heroText": "This policy explains what happens to your text and your account data on Aihumanizer. The short version: the free rewrite never leaves your browser, and a cloud rewrite sends only the text you paste in to the site's server, which returns the result. The full picture is below.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "free-lane",
+      "title": "The free rewrite stays in your browser",
+      "body": "When you humanize AI text with the free tool, the work runs on your own device, inside your browser. The text you paste in is never uploaded to any server, and no copy of it is kept after you close or refresh the page."
+    },
+    {
+      "id": "cloud-lane",
+      "title": "Cloud rewrites on a paid plan",
+      "body": "A cloud rewrite from a Pro plan or the Word Pack cannot run on your device, so your input is sent to the site's server, rewritten by a stronger cloud model, and returned to you. Only the text needed for the rewrite is sent. It is used to produce your result and is not sold, shared or added to any training set."
+    },
+    {
+      "id": "account-data",
+      "title": "Account and payment data",
+      "body": "Buying a plan creates an account so your monthly cloud allowance can be counted. That account holds your email address and your plan status. Payments are handled by a payment processor, not on this site: card details go to the processor and never reach the site's own database."
+    },
+    {
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "The free tool needs no cookies and sets none. Signing in to a paid plan uses a session cookie so the site can keep you logged in and count your allowance. Details are on the cookies page."
+    },
+    {
+      "id": "how-rewriting-works",
+      "title": "How the rewriting changes your text",
+      "body": "The tool works on the two signals AI detectors read: perplexity (how predictable each word is) and burstiness (how much sentence length and rhythm vary). It varies sentence structure and word choice while working to preserve original meaning, so the result reads as natural writing rather than as uniform machine output. This happens to your text alone; nothing about you is inferred or recorded."
+    },
+    {
+      "id": "your-rights",
+      "title": "Your choices and requests",
+      "body": "You can use the free tool without giving any personal data at all. To ask what data is held about your account, or to have it deleted, write through the contact form with the email address tied to your purchase, and it will be actioned as described there."
+    },
+    {
+      "id": "your-files",
+      "title": "Your Files",
+      "body": "Files processed in the cloud are uploaded to the operator's own storage. The switch beside the upload control is on by default: while it is on, a file is kept for at most 7 days, used only to test and improve this tool's quality, shared with no one else, and then deleted automatically with the deletion checked; with it off, the file is deleted as soon as the job finishes. Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Privacy Policy – Aihumanizer",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Aihumanizer"
+    }
+  }
+}

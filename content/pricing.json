@@ -1,0 +1,279 @@
+{
+  "title": "Aihumanizer Pricing: Free Rewrites & Paid Cloud Plan",
+  "description": "Free on-device rewriting with no sign-up, or the paid Pro plan at $7 a month ($70 a year) and a $15 one-time 25,000 Word Pack. Cancel anytime.",
+  "h1": "Pricing",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Use it free now",
+      "href": "/",
+      "primary": true
+    },
+    {
+      "label": "Get Pro — $7/month",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro",
+      "provider": "stripe"
+    },
+    {
+      "label": "Get Pro yearly — $70/year",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pro-annual",
+      "provider": "stripe"
+    },
+    {
+      "label": "Buy 25,000 Word Pack — $15",
+      "href": "/pricing/",
+      "primary": false,
+      "action": "checkout",
+      "product": "pack-25k",
+      "provider": "stripe"
+    }
+  ],
+  "sections": [
+    {
+      "id": "plans",
+      "title": "Plans",
+      "body": "Aihumanizer is for students and writers who need AI-drafted English to read naturally before they hand it in or publish it. Free covers the whole tool on your device; the paid options buy speed, quality and longer runs.",
+      "items": [
+        {
+          "title": "Free",
+          "body": "$0. Rewrite AI text free, right in your browser — no sign-up, no limits on how many times you use it, no watermark. Copy and compare your result side by side. Honest note: the on-device model is slower and plainer than the paid plan's cloud rewrites."
+        },
+        {
+          "title": "Pro",
+          "body": "$7 per month. Cloud-quality rewrites in seconds instead of minutes on your device. 20,000 output words a month, up to 2,500 words per rewrite. Priority processing at peak times. Adjustable tone settings (neutral, casual, academic)."
+        },
+        {
+          "title": "Pro yearly",
+          "body": "$5.83 per month, billed $70 yearly — save 17%. Same entitlements as monthly Pro: 20,000 output words a month, 2,500 words per run, priority processing and adjustable tone settings."
+        },
+        {
+          "title": "25,000 Word Pack",
+          "body": "$15 once, 25,000 output words that never expire. Same cloud model: seconds-fast, higher quality, up to 2,500 words per rewrite. For a term paper or a batch of drafts: pay once, never subscribe."
+        }
+      ]
+    },
+    {
+      "id": "comparison",
+      "title": "What separates the plans",
+      "body": "Every plan rewrites AI text and preserves your meaning. These are the differences that decide which one fits you.",
+      "table": {
+        "caption": "Free vs Pro vs 25,000 Word Pack",
+        "columns": [
+          "Free",
+          "Pro",
+          "25,000 Word Pack"
+        ],
+        "rows": [
+          {
+            "cells": [
+              "Where it runs",
+              "Your browser",
+              "Cloud"
+            ],
+            "status": "working",
+            "recordKey": "cmp-runtime",
+            "observedAt": "2026-12-23"
+          },
+          {
+            "cells": [
+              "Speed",
+              "A couple of minutes on long text",
+              "Seconds"
+            ],
+            "status": "working",
+            "recordKey": "cmp-speed",
+            "observedAt": "2026-12-23"
+          },
+          {
+            "cells": [
+              "Words per rewrite",
+              "About 1,000",
+              "2,500"
+            ],
+            "status": "working",
+            "recordKey": "cmp-per-run",
+            "observedAt": "2026-12-23"
+          },
+          {
+            "cells": [
+              "Monthly words",
+              "No run cap",
+              "20,000 output words"
+            ],
+            "status": "working",
+            "recordKey": "cmp-quota",
+            "observedAt": "2026-12-23"
+          },
+          {
+            "cells": [
+              "Priority processing",
+              "No",
+              "Yes"
+            ],
+            "status": "working",
+            "recordKey": "cmp-priority",
+            "observedAt": "2026-12-23"
+          },
+          {
+            "cells": [
+              "Tone settings",
+              "Basic",
+              "Neutral, casual, academic"
+            ],
+            "status": "working",
+            "recordKey": "cmp-tone",
+            "observedAt": "2026-12-23"
+          },
+          {
+            "cells": [
+              "Expiry",
+              "Never",
+              "Words reset monthly; cancel anytime"
+            ],
+            "status": "working",
+            "recordKey": "cmp-expiry",
+            "observedAt": "2026-12-23"
+          }
+        ],
+        "lastCheckedAt": "2026-12-23"
+      }
+    },
+    {
+      "id": "trust",
+      "title": "Payments",
+      "body": "Checkout is handled by Waffo. Card, Apple Pay and Google Pay are accepted. Refund and cancellation terms are in the FAQ below and in our [refund policy](/refund-policy/)."
+    },
+    {
+      "id": "faq",
+      "title": "Billing questions",
+      "body": "Short answers to the questions buyers actually ask about money. Longer terms live on our [refund policy](/refund-policy/) and [terms of service](/terms/) pages."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I cancel Pro whenever I want?",
+      "answer": "Yes. Cancel any time from your account and your plan stays active until the end of the period you already paid for. Cancelling stops future charges; it does not delete results you already made or switch off the free tool, which never needs an account."
+    },
+    {
+      "question": "What happens when my monthly words run out?",
+      "answer": "Cloud rewrites pause and the tool tells you plainly — no silent failures. You can wait for the next month's reset, buy a 25,000 Word Pack, or keep rewriting free on your device, which has no word counter at all."
+    },
+    {
+      "question": "How do refunds work?",
+      "answer": "Refunds and cancellations follow our [refund policy](/refund-policy/). If a charge went through in error or the product does not work as described, write to us through the form on the [contact page](/contact/) with the email you paid from and we will sort it out."
+    },
+    {
+      "question": "Do the 25,000 Word Pack words expire?",
+      "answer": "No. Pack words are one-time and never expire, month after month. Subscription words are the opposite: they reset at the start of each billing cycle and do not carry over."
+    },
+    {
+      "question": "Will I be charged again automatically?",
+      "answer": "Monthly and yearly Pro renew automatically at the same price — $7 or $70 — until you cancel. The 25,000 Word Pack is a single charge and never renews."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://site.example/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Pricing",
+            "item": "https://site.example/pricing/"
+          }
+        ]
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Aihumanizer",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web browser",
+        "offers": [
+          {
+            "@type": "Offer",
+            "name": "Free",
+            "price": "0",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro",
+            "price": "7",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "Pro yearly",
+            "price": "70",
+            "priceCurrency": "USD"
+          },
+          {
+            "@type": "Offer",
+            "name": "25,000 Word Pack",
+            "price": "15",
+            "priceCurrency": "USD"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Can I cancel Pro whenever I want?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Cancel any time and your plan stays active until the end of the period you already paid for. Cancelling stops future charges and does not delete results you already made."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens when my monthly words run out?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Cloud rewrites pause and the tool tells you plainly. You can wait for the next month's reset, buy a 25,000 Word Pack, or keep rewriting free on your device."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do refunds work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Refunds and cancellations follow our refund policy. If a charge went through in error, contact us through the form on the contact page."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do the 25,000 Word Pack words expire?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. Pack words never expire. Subscription words reset at the start of each billing cycle and do not carry over."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will I be charged again automatically?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Monthly and yearly Pro renew automatically at $7 or $70 until you cancel. The 25,000 Word Pack is a single charge and never renews."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

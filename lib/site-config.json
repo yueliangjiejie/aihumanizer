@@ -1,0 +1,1139 @@
+{
+  "title": "Aihumanizer – Free AI Humanizer to Humanize AI Text",
+  "description": "Humanize AI text free in your browser, no sign up. Paste your draft, get a natural rewrite you can copy, and check the monthly detector benchmark.",
+  "brandName": "Aihumanizer",
+  "domain": "aihumanizer.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+    {
+      "path": "/",
+      "contentKey": "home",
+      "title": "AI Humanizer – Humanize AI Text Online, Free, No Sign Up",
+      "description": "Paste AI text and get a natural rewrite in your browser. This free AI humanizer needs no sign up, never uploads your text, and limits each run to about 1,000 words.",
+      "index": true,
+      "canonical": "/",
+      "navLabel": "AI Humanizer",
+      "role": "home",
+      "routeArchetype": "home_tool",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "46a9eb020bf0533cf3452f592d1a14f3ccc8004800fd885a93793c23698b3930",
+      "requiredStates": [
+        "empty",
+        "selected_or_uploaded",
+        "processing",
+        "success",
+        "validation_error",
+        "runtime_error",
+        "reset"
+      ],
+      "requiredActions": [
+        "select_or_upload",
+        "preview_source",
+        "start_or_confirm_processing",
+        "preview_result",
+        "download",
+        "replace_or_reset"
+      ],
+      "copyContractRef": "copy:6b3472317aa551097cd87ed158e360a832e44b3e5dd497d4b372109a6db8fee1",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-23"
+    },
+    {
+      "path": "/pricing/",
+      "contentKey": "pricing",
+      "title": "Aihumanizer Pricing: Free Rewrites & Paid Cloud Plan",
+      "description": "Free on-device rewriting with no sign-up, or the paid Pro plan at $7 a month ($70 a year) and a $15 one-time 25,000 Word Pack. Cancel anytime.",
+      "index": true,
+      "canonical": "/pricing/",
+      "navLabel": "Pricing",
+      "role": "pricing",
+      "routeArchetype": "pricing",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/pricing/",
+      "coverageMode": "direct_screen",
+      "representativeScreenId": null,
+      "designIrHash": "48223c8e1f41fc8e57a1397a7294e3a0c76bd927db2c160750f47a66b5734085",
+      "requiredStates": [
+        "plans_ready",
+        "checkout_unavailable_or_removed"
+      ],
+      "requiredActions": [
+        "inspect_plan_limits",
+        "select_plan_or_contact"
+      ],
+      "copyContractRef": "copy:ef087d31d2105f0e471331656dee076c7ed83c0e8d0626e52b250c4644fc2c67",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-23"
+    },
+    {
+      "path": "/contact/",
+      "contentKey": "contact",
+      "title": "Contact Aihumanizer",
+      "description": "Write to Aihumanizer about a rewrite result, a missing feature, a billing question or a privacy request. The contact form reaches the site's owner directly.",
+      "index": true,
+      "canonical": "/contact/",
+      "navLabel": "Contact",
+      "role": "contact",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/contact/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "1d0cb10f2c837dc661329d996c2ade7ae63b6697eb5aeaddeb6ad12e426010b3",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:465bc632f827a574b1bffcea0b512968335c412750b23e194fedac19bb8c8141",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-23"
+    },
+    {
+      "path": "/privacy/",
+      "contentKey": "privacy",
+      "title": "Privacy Policy – Aihumanizer",
+      "description": "How Aihumanizer handles your text: the free rewrite runs in your browser and uploads nothing; a cloud rewrite sends your input to the site's server to produce the result.",
+      "index": true,
+      "canonical": "/privacy/",
+      "navLabel": "Privacy",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/privacy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "f23311b5aacedc3956249263774a6533defafaaea33042248ac3ab3cbbecd47d",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:db136e8a9e365b836d62588458f65cae239f006cc09d59171fae2decabe8a325",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-23"
+    },
+    {
+      "path": "/terms/",
+      "contentKey": "terms",
+      "title": "Terms of Service – Aihumanizer",
+      "description": "The terms for using Aihumanizer: what the tool does, what plans include, what counts as acceptable use, and how subscriptions renew and end.",
+      "index": true,
+      "canonical": "/terms/",
+      "navLabel": "Terms",
+      "role": "legal",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/terms/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "3f673bf690ba1183c7094f559ca047643dd10e03628fed3afc17ebed76c60e3f",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:96701bca6bbc5d3a00fedaeddb6b2c27ab3ced6063af8bdeb9d04a72b8a22aeb",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-23"
+    },
+    {
+      "path": "/refund-policy/",
+      "contentKey": "refund-policy",
+      "title": "Refund & Cancellation Policy – Aihumanizer",
+      "description": "How cancelling a Pro plan works and how to request a refund: cancel anytime, keep access to the end of the paid period, and Word Pack rewrites never expire.",
+      "index": true,
+      "canonical": "/refund-policy/",
+      "navLabel": "Refund Policy",
+      "role": "legal",
+      "routeArchetype": "article_guide",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund-policy/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "c6ae7c7575c9fa944c9d71780350e116323408f6566e4bcd2de73bbce24e81d6",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_context",
+        "follow_contextual_cta"
+      ],
+      "copyContractRef": "copy:403cbe112c6200625ea01ab42d7acf7408027e34c91afea45adde857b98fa904",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-23"
+    },
+    {
+      "path": "/refund/",
+      "contentKey": "refund",
+      "title": "Request a Refund – Aihumanizer",
+      "description": "Start a refund or billing-correction request for an Aihumanizer purchase: what to include in the message and what happens next.",
+      "index": false,
+      "canonical": "/refund/",
+      "navLabel": "Request a Refund – Aihumanizer",
+      "routeArchetype": "legal",
+      "indexPolicy": "noindex",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/refund/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "07525fb23abd013df6ebd6b733cfcc3fe54b40c7f1e3c2b81fad676b3f1e9832",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:5b5325aacf10f2477a075b7f5b8a90f29f19b4daf5f30ad667b7b92e926b5526",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-23"
+    },
+    {
+      "path": "/cookies/",
+      "contentKey": "cookies",
+      "title": "Cookies on Aihumanizer",
+      "description": "What Aihumanizer stores in your browser: the free rewrite sets no cookies, and signing in to a paid plan uses one session cookie to keep you logged in.",
+      "index": true,
+      "canonical": "/cookies/",
+      "navLabel": "Cookies on Aihumanizer",
+      "routeArchetype": "legal",
+      "indexPolicy": "index",
+      "publicExposure": true,
+      "routeCompositionRequired": true,
+      "compositionIdOrTemplateFamily": "route:/cookies/",
+      "coverageMode": "inherited_template",
+      "representativeScreenId": null,
+      "designIrHash": "ecc72ef95c3899cefa83bc89414c9fb26caa47d93aca350e5d3e21e600092998",
+      "requiredStates": [
+        "ready"
+      ],
+      "requiredActions": [
+        "navigate_document",
+        "return_to_product"
+      ],
+      "copyContractRef": "copy:f523516a8c625ddd1903395837bac17be6f99425e297ded69764e5f606327aea",
+      "verdict": "not_applicable",
+      "lastModified": "2026-12-23"
+    }
+  ],
+  "nav": [
+    {
+      "label": "AI Humanizer",
+      "href": "/"
+    },
+    {
+      "label": "Pricing",
+      "href": "/pricing/"
+    }
+  ],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+    "background": "#edf0f2",
+    "surface": "#ffffff",
+    "text": "#1b1f26",
+    "accent": "#b3273a",
+    "font": "system-ui, sans-serif"
+  },
+  "visual": {
+    "layoutArchetype": "Every page is one desk: a full-width white working card (the",
+    "navigationModel": "Header: wordmark with the red-pencil mark left, three groupe",
+    "heroComposition": "One compact left-aligned H1 reading as the tool's title dire",
+    "radiusFamily": "One family: desk card and plan cards 14px, controls and butt",
+    "buttonGeometry": "Filled rectangles 48px tall, 8px radius, 24px side padding;",
+    "surfaceTreatment": "Two lightness steps: the porcelain ground and pure white des",
+    "backgroundTexture": "None: the porcelain desk stays flat; the only texture is cod",
+    "dataDisplay": "Real tables with label column left and figures right-aligned",
+    "iconLanguage": "1.5px-stroke line icons on a 24 grid, only where a control n",
+    "sectionSequence": [
+      "tool",
+      "answer",
+      "how-it-works",
+      "use-cases",
+      "limitations",
+      "closing"
+    ],
+    "density": "comfortable",
+    "motion": "subtle",
+    "motionMotifs": [
+      "The rewrite's red marks appear as the result text enters: a",
+      "The primary button's working state swaps its label in place,",
+      "Plan card selection moves a 2px crimson border, no lift"
+    ],
+    "typeScale": 1.4,
+    "headingWeight": 700,
+    "headingCase": "none",
+    "contentMeasure": 72,
+    "maxWidth": 1120,
+    "colors": {
+      "background": "#edf0f2",
+      "surface": "#ffffff",
+      "text": "#1b1f26",
+      "accent": "#b3273a",
+      "secondary": "#1f3b4d",
+      "gradient": {
+        "angle": 150,
+        "from": "#e6d8dc",
+        "to": "#dcb4bb"
+      },
+      "font": "'Public Sans', system-ui, sans-serif",
+      "headingFont": "'Bricolage Grotesque', 'Public Sans', sans-serif"
+    },
+    "variantDefaults": {
+      "tool": "One white desk card holding the whole loop: input pane, resu",
+      "statusStrip": "One 13px text-soft line inside the desk card's bottom edge,",
+      "cards": "Surface-fill cards one tone above the ground, 24px padding,",
+      "faq": "Single column, questions 600 same size, answers in body colo",
+      "hero": "Bricolage Grotesque 700, clamp(30px, 3.6vw, 46px), one line,",
+      "table": "Real tables: label column left, numeric columns right-aligne",
+      "input": "White fill, 1.5px #9AA6AD edge (3:1+ on the desk), 8px radiu"
+    },
+    "aestheticDirection": "the red-pencil desk",
+    "customDialect": {
+      "space": {
+        "related": 1,
+        "group": 1.1,
+        "section": 1.15
+      },
+      "displayFloorBoost": 1,
+      "textureOpacity": 0,
+      "motion": {
+        "duration": 0.9,
+        "distance": 1,
+        "ease": "cubic-bezier(0.3,0,0.2,1)"
+      }
+    },
+    "firstScreenBrief": "",
+    "brandVoice": {
+      "headline": "Write it like you, not like a bot.",
+      "lede": "Paste AI text and get a natural rewrite in your browser, free and without sign-up."
+    },
+    "signatureObject": "",
+    "subjectInventory": []
+  },
+  "composition": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "hero",
+          "variant": "one compact left-aligned line that reads as the tool's title",
+          "emphasis": "lead"
+        },
+        {
+          "type": "tool",
+          "variant": "one full-width white rewrite desk: large paste textarea on t",
+          "label": "Humanize my text",
+          "capability": "humanize-free"
+        },
+        {
+          "type": "statusStrip",
+          "variant": "one quiet 13px line inside the desk card's bottom edge stati",
+          "source": "answer"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "group",
+              "span": 7,
+              "children": [
+                {
+                  "type": "prose",
+                  "source": "answer",
+                  "emphasis": "lead"
+                }
+              ]
+            },
+            {
+              "type": "group",
+              "span": 4,
+              "sticky": true,
+              "children": [
+                {
+                  "type": "steps",
+                  "variant": "plain numerals at text size, generous gaps, no badges",
+                  "source": "how-it-works"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "cards",
+              "variant": "four horizontal cards, surface one tone above the ground, no",
+              "source": "use-cases"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "limitations"
+        },
+        {
+          "type": "actions",
+          "variant": "one primary-styled in-page link back to the desk, wording us",
+          "source": "closing"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  },
+  "routeCompositions": {
+    "/pricing/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact line, the billing toggle with its saving beside",
+            "label": "Pricing"
+          },
+          {
+            "type": "cards",
+            "variant": "three plan columns side by side on one desktop screen: Free",
+            "source": "plans"
+          },
+          {
+            "type": "table",
+            "variant": "real table, feature rows grouped under small headings, the r",
+            "source": "comparison"
+          },
+          {
+            "type": "prose",
+            "variant": "a short quiet trust note below the cards",
+            "source": "trust"
+          },
+          {
+            "type": "faq",
+            "variant": "single column, bold same-size questions, billing and cancell",
+            "source": "faq"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/contact/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact line, the form directly under it",
+            "label": "Contact"
+          },
+          {
+            "type": "form",
+            "capability": "contact-message",
+            "children": [
+              {
+                "type": "input",
+                "label": "Your email",
+                "name": "email",
+                "placeholder": "you@example.com",
+                "required": true,
+                "inputType": "email"
+              },
+              {
+                "type": "select",
+                "label": "What is it about?",
+                "name": "topic",
+                "required": true,
+                "options": [
+                  "A rewrite result",
+                  "Billing or my plan",
+                  "A privacy request",
+                  "Something else"
+                ]
+              },
+              {
+                "type": "textarea",
+                "label": "Your message",
+                "name": "message",
+                "placeholder": "What happened, and what should it have done?",
+                "required": true
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "prose",
+                "source": "what-to-expect"
+              },
+              {
+                "type": "prose",
+                "source": "wrong-result"
+              },
+              {
+                "type": "prose",
+                "source": "billing"
+              },
+              {
+                "type": "prose",
+                "source": "privacy-requests"
+              },
+              {
+                "type": "prose",
+                "source": "what-we-cannot-help"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/privacy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "label": "Privacy"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "free-lane"
+              },
+              {
+                "type": "prose",
+                "source": "cloud-lane"
+              },
+              {
+                "type": "prose",
+                "source": "account-data"
+              },
+              {
+                "type": "prose",
+                "source": "cookies"
+              },
+              {
+                "type": "prose",
+                "source": "how-rewriting-works"
+              },
+              {
+                "type": "prose",
+                "source": "your-rights"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/terms/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "label": "Terms"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "the-service"
+              },
+              {
+                "type": "prose",
+                "source": "plans-billing"
+              },
+              {
+                "type": "prose",
+                "source": "acceptable-use"
+              },
+              {
+                "type": "prose",
+                "source": "no-guarantee"
+              },
+              {
+                "type": "prose",
+                "source": "liability"
+              },
+              {
+                "type": "prose",
+                "source": "changes"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund-policy/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "label": "Refund Policy"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "cancelling"
+              },
+              {
+                "type": "prose",
+                "source": "packs"
+              },
+              {
+                "type": "prose",
+                "source": "refund-requests"
+              },
+              {
+                "type": "prose",
+                "source": "chargebacks"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/refund/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "label": "Request a Refund"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "what-to-include"
+              },
+              {
+                "type": "prose",
+                "source": "after-you-send"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/cookies/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "label": "Cookies"
+          },
+          {
+            "type": "stack",
+            "children": [
+              {
+                "type": "prose",
+                "source": "no-cookies-on-free"
+              },
+              {
+                "type": "prose",
+                "source": "session-cookie"
+              },
+              {
+                "type": "prose",
+                "source": "payment-cookies"
+              },
+              {
+                "type": "prose",
+                "source": "managing-cookies"
+              }
+            ]
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    },
+    "/": {
+      "root": {
+        "type": "shell",
+        "children": [
+          {
+            "type": "nav"
+          },
+          {
+            "type": "hero",
+            "variant": "one compact left-aligned line that reads as the tool's title",
+            "emphasis": "lead"
+          },
+          {
+            "type": "tool",
+            "variant": "one full-width white rewrite desk: large paste textarea on t",
+            "label": "Humanize my text",
+            "capability": "humanize-free"
+          },
+          {
+            "type": "statusStrip",
+            "variant": "one quiet 13px line inside the desk card's bottom edge stati",
+            "source": "answer"
+          },
+          {
+            "type": "row",
+            "children": [
+              {
+                "type": "group",
+                "span": 7,
+                "children": [
+                  {
+                    "type": "prose",
+                    "source": "answer",
+                    "emphasis": "lead"
+                  }
+                ]
+              },
+              {
+                "type": "group",
+                "span": 4,
+                "sticky": true,
+                "children": [
+                  {
+                    "type": "steps",
+                    "variant": "plain numerals at text size, generous gaps, no badges",
+                    "source": "how-it-works"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "type": "group",
+            "children": [
+              {
+                "type": "cards",
+                "variant": "four horizontal cards, surface one tone above the ground, no",
+                "source": "use-cases"
+              }
+            ]
+          },
+          {
+            "type": "prose",
+            "source": "limitations"
+          },
+          {
+            "type": "actions",
+            "variant": "one primary-styled in-page link back to the desk, wording us",
+            "source": "closing"
+          },
+          {
+            "type": "footer"
+          }
+        ]
+      }
+    }
+  },
+  "capabilities": [
+    {
+      "id": "humanize-free",
+      "title": "Humanize AI text",
+      "summary": "Rewrites the pasted AI draft into a natural, meaning-preserving version in the visitor's own browser; the free lane never uploads the text.",
+      "operation": "text-transform",
+      "params": {
+        "pipeline": [
+          "count"
+        ],
+        "sourceInput": "draft"
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The free rewrite runs entirely in the visitor's browser; the draft never leaves the device. A cloud run sends the input to the site's server and it is kept 7 days.",
+      "inputs": [
+        {
+          "id": "draft",
+          "kind": "text",
+          "label": "Paste your AI draft",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "text",
+          "label": "Humanized text"
+        }
+      ],
+      "states": {
+        "idle": "Empty result pane, nothing standing in for a result; the primary button reads 'H",
+        "working": "A readable progress line ('Rewriting your draft…') with a progress bar inside th",
+        "success": "The rewrite appears beside the original with red revision marks on changed words",
+        "error": "An inline message beside the draft field names what went wrong (too long, empty)",
+        "empty": "The pane shows no placeholder result before the first run"
+      },
+      "validation": [
+        {
+          "id": "min-length",
+          "rule": "at least 5 words of draft text",
+          "message": "Paste at least a few words of your draft first."
+        },
+        {
+          "id": "max-length",
+          "rule": "about 1,000 words per run",
+          "message": "This draft is over the free run's about-1,000-word limit — shorten it or split it."
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 300000,
+        "notes": "About 1,000 words per free run, on-device; the Pro cloud lane (about 100 output words per run, 200 runs a month) is sold on the pricing page, never selected inside the tool"
+      },
+      "telemetry": [
+        "humanize-free-run"
+      ]
+    },
+    {
+      "id": "contact-message",
+      "title": "Write to Aihumanizer",
+      "summary": "Composes and sends the visitor's message about a result, billing or privacy to the site owner through the contact runtime.",
+      "operation": "text-transform",
+      "params": {
+        "pipeline": [
+          "count"
+        ],
+        "sourceInput": "message"
+      },
+      "execution": "client",
+      "privacy": "in-browser",
+      "privacyNote": "The message goes to the site owner's inbox only and is kept as long as needed to answer it.",
+      "inputs": [
+        {
+          "id": "email",
+          "kind": "text",
+          "label": "Your email",
+          "required": true
+        },
+        {
+          "id": "message",
+          "kind": "text",
+          "label": "Your message",
+          "required": true
+        }
+      ],
+      "outputs": [
+        {
+          "kind": "text",
+          "label": "Message sent confirmation"
+        }
+      ],
+      "states": {
+        "idle": "Empty fields with distinct placeholder text",
+        "working": "The send button shows 'Sending…' in place",
+        "success": "An inline success line says the message was sent and when to expect a reply",
+        "error": "Every missing or invalid field is listed once, each error beside its own field",
+        "empty": "No result yet"
+      },
+      "validation": [
+        {
+          "id": "email-shape",
+          "rule": "a valid email address",
+          "message": "Enter an email address we can reply to."
+        },
+        {
+          "id": "message-length",
+          "rule": "at least 10 characters",
+          "message": "Tell us a little more so we can help."
+        }
+      ],
+      "limits": {
+        "maxInputBytes": 20000,
+        "notes": "One message per submission"
+      },
+      "telemetry": [
+        "contact-message-run"
+      ]
+    }
+  ],
+  "toolSpecs": [],
+  "runtimeRequirements": {
+    "requiresCapability": true,
+    "requiredCapabilityOperations": [
+      "text-transform"
+    ],
+    "requiresAuth": true,
+    "requiresBilling": false
+  },
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {
+    "reason": "no_domain",
+    "deferred": [
+      "own_domain",
+      "google_sign_in"
+    ]
+  },
+  "runtimePrivacy": {
+    "analytics": "aggregate",
+    "requiresConsent": false
+  },
+  "demandSelectionHash": "19acb946625a9b9507e027d02a971f1d2c8feb52bac42d8de3094f3a8cb0e5ab",
+  "assetPlan": [
+    {
+      "path": "/images/entities/cmp-runtime.svg",
+      "subject": "Where it runs",
+      "purpose": "",
+      "alt": "Where it runs",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-runtime",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-speed.svg",
+      "subject": "Speed",
+      "purpose": "",
+      "alt": "Speed",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-speed",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-per-run.svg",
+      "subject": "Words per rewrite",
+      "purpose": "",
+      "alt": "Words per rewrite",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-per-run",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-quota.svg",
+      "subject": "Monthly words",
+      "purpose": "",
+      "alt": "Monthly words",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-quota",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-priority.svg",
+      "subject": "Priority processing",
+      "purpose": "",
+      "alt": "Priority processing",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-priority",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-tone.svg",
+      "subject": "Tone settings",
+      "purpose": "",
+      "alt": "Tone settings",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-tone",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    },
+    {
+      "path": "/images/entities/cmp-expiry.svg",
+      "subject": "Expiry",
+      "purpose": "",
+      "alt": "Expiry",
+      "source": "ai-generated-original",
+      "sourcePage": null,
+      "license": "ai-generated-original",
+      "attribution": "",
+      "kind": "decorative",
+      "role": "entity-icon",
+      "route": null,
+      "sectionId": null,
+      "recordKey": "cmp-expiry",
+      "generatedSvg": null,
+      "generationPrompt": null,
+      "fallbackQuery": null
+    }
+  ],
+  "recipeCss": ":root{\n  --background:#EDF0F2;\n  --surface:#FFFFFF;\n  --surface-alt:#E2E7EA;\n  --text:#1B1F26;\n  --text-soft:#4A535E;\n  --accent:#B3273A;\n  --accent-deep:#8E1F2F;\n  --on-accent:#FFFFFF;\n  --secondary:#1F3B4D;\n  --line:#C6CFD4;\n  --radius-card:14px;\n  --radius-control:8px;\n  --mark:#B3273A;\n}\nhtml{background:var(--background);color:var(--text);font-family:'Public Sans',system-ui,sans-serif;font-size:17px;line-height:1.65;}\nh1,h2,h3{font-family:'Bricolage Grotesque','Public Sans',sans-serif;font-weight:700;line-height:1.2;letter-spacing:-0.015em;}\n::selection{background:var(--accent);color:var(--on-accent);}\na{color:var(--accent-deep);text-decoration-thickness:1.5px;text-underline-offset:3px;}\na:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}\n.ss-tool{background:var(--surface);border-radius:var(--radius-card);}\n.ss-primary{background:var(--accent);color:var(--on-accent);border-radius:var(--radius-control);font-weight:600;}\n.ss-primary:hover{background:var(--accent-deep);}\n.ss-primary:active{background:#7A1A27;}\n.ss-primary[aria-disabled=\"true\"]{background:var(--accent);opacity:.45;cursor:not-allowed;}\n.ss-secondary{background:transparent;color:var(--accent-deep);border:1.5px solid var(--line);border-radius:var(--radius-control);font-weight:600;}\n.ss-secondary:hover{border-color:var(--accent);}\ninput,textarea,select{background:var(--surface);border:1.5px solid #9AA6AD;border-radius:var(--radius-control);color:var(--text);}\ninput:hover,textarea:hover,select:hover{border-color:var(--secondary);}\ntextarea{min-height:220px;line-height:1.6;resize:vertical;}\n \n.rewrite-mark{background:transparent;box-shadow:inset 0 -2px 0 var(--mark);}\n.rewrite-caret{color:var(--mark);font-weight:700;}\n.remark-underline{border-bottom:2px solid var(--mark);}\n@media (prefers-reduced-motion: reduce){*{animation:none!important;transition:none!important;}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+    "executableCapabilityIds": [
+      "humanize-free",
+      "contact-message"
+    ],
+    "authE2E": false,
+    "billingE2E": false,
+    "backendMode": "WORKER_REQUIRED"
+  },
+  "fontLinks": [
+    "https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap",
+    "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@400;700&display=swap"
+  ],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+    {
+      "title": "Product",
+      "links": [
+        {
+          "label": "AI Humanizer",
+          "href": "/"
+        },
+        {
+          "label": "Pricing",
+          "href": "/pricing/"
+        },
+        {
+          "label": "Contact",
+          "href": "/contact/"
+        }
+      ]
+    },
+    {
+      "title": "Billing",
+      "links": [
+        {
+          "label": "Request a Refund",
+          "href": "/refund/"
+        },
+        {
+          "label": "Refund & Cancellation Policy",
+          "href": "/refund-policy/"
+        }
+      ]
+    },
+    {
+      "title": "Legal",
+      "links": [
+        {
+          "label": "Privacy Policy",
+          "href": "/privacy/"
+        },
+        {
+          "label": "Terms of Service",
+          "href": "/terms/"
+        },
+        {
+          "label": "Cookies",
+          "href": "/cookies/"
+        }
+      ]
+    }
+  ],
+  "footerNote": "Aihumanizer is an independent site and is not affiliated with any AI provider or detector. Rewrites are editorial help; we never guarantee any detector result."
+}

@@ -1,0 +1,48 @@
+{
+  "title": "Terms of Service – Aihumanizer",
+  "description": "The terms for using Aihumanizer: what the tool does, what plans include, what counts as acceptable use, and how subscriptions renew and end.",
+  "h1": "Terms of Service",
+  "heroText": "These terms cover using Aihumanizer, buying a plan, and what the tool does and does not promise. By using the site you accept them. The points people ask about most — renewals, cancellations, refunds — are also summarised on the refund policy page.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "the-service",
+      "title": "What the service is",
+      "body": "Aihumanizer is a tool that rewrites AI-generated text so it reads as natural human writing, working to preserve original meaning. The free rewrite runs in your own browser. A Pro plan or Word Pack adds cloud rewrites done by a stronger cloud model, in the monthly allowance the plan states."
+    },
+    {
+      "id": "plans-billing",
+      "title": "Plans, prices and renewals",
+      "body": "Plans, prices and allowances are the ones shown on the pricing page. A Pro subscription renews each billing period until you cancel. Cancelling stops the next renewal; your plan stays active to the end of the period you already paid for, and Word Pack cloud rewrites that are bought once never expire."
+    },
+    {
+      "id": "acceptable-use",
+      "title": "Acceptable use",
+      "body": "Use the tool on text you have the right to edit. You are responsible for how you use the output: passing a rewritten text off as your own original work where that breaks your school's, publisher's or employer's rules is your decision and your responsibility, not something the site permits or encourages. Automated abuse that hammers the site or resells its output is not allowed."
+    },
+    {
+      "id": "no-guarantee",
+      "title": "What the tool does not promise",
+      "body": "The tool rewrites text to read like human writing, and it does not guarantee that every result will pass every AI detector, or that a detector's score of any given text stays the same over time. Detector models change constantly, so any claim elsewhere that output is permanently undetectable AI writing should be read with that in mind. Results are meant to preserve original meaning; check important documents before you rely on them."
+    },
+    {
+      "id": "liability",
+      "title": "Liability",
+      "body": "The service is provided as it is. To the extent the law allows, Aihumanizer is not liable for losses that come from how you use the tool's output, including academic, professional or commercial consequences. Nothing in these terms removes rights you have that cannot be signed away."
+    },
+    {
+      "id": "changes",
+      "title": "Changes to these terms",
+      "body": "If these terms change, the updated version is published on this page. Changes that affect a plan you have already paid for, such as a price change, apply from your next renewal, not in the middle of a period you paid for."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Terms of Service – Aihumanizer",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Aihumanizer"
+    }
+  }
+}

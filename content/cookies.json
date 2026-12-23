@@ -1,0 +1,38 @@
+{
+  "title": "Cookies on Aihumanizer",
+  "description": "What Aihumanizer stores in your browser: the free rewrite sets no cookies, and signing in to a paid plan uses one session cookie to keep you logged in.",
+  "h1": "Cookies on Aihumanizer",
+  "heroText": "Aihumanizer keeps cookies to a minimum: the free rewrite sets none at all, and a paid plan uses one session cookie while you are signed in. This page lists everything the site stores in your browser.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "no-cookies-on-free",
+      "title": "The free rewrite sets no cookies",
+      "body": "Using the tool free, with no sign-up, sets no cookies and reads nothing already stored in your browser. Your text stays on your device, so there is nothing to track and nothing to clear."
+    },
+    {
+      "id": "session-cookie",
+      "title": "The sign-in session cookie",
+      "body": "Signing in to a paid plan sets one cookie that says you are logged in, so the site can count your monthly cloud allowance without asking you to sign in on every rewrite. It is removed when you sign out or when it expires. Blocking or deleting it does not damage anything: the tool simply asks you to sign in again."
+    },
+    {
+      "id": "payment-cookies",
+      "title": "During checkout",
+      "body": "Payments happen on the payment provider's own pages, so any cookies there are the provider's, set under its own policy, not this site's. The site does not read them."
+    },
+    {
+      "id": "managing-cookies",
+      "title": "Managing cookies",
+      "body": "Every browser lets you delete cookies or block them per site, in its settings. Deleting the session cookie only signs you out. Questions about anything stored here can go through the contact form."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookies on Aihumanizer",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Aihumanizer"
+    }
+  }
+}
