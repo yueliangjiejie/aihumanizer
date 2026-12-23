@@ -4,14 +4,14 @@
 // second — and the refund policy is one link away from there.
 import type { PageContent } from "../../lib/content";
 import { jsonLd, md } from "../../lib/md";
-import { SiteFooter, SiteHeader } from "../site/SiteChrome";
+import { SiteFooter, SiteHeader, type ChromeConfig } from "../site/SiteChrome";
 
-type PageProps = { route: { path?: string }; content: PageContent; config: unknown };
+type PageProps = { route: { path?: string }; content: PageContent; config: ChromeConfig };
 
 export default function TermsPage({ content, config }: PageProps) {
   return (
     <>
-      <SiteHeader path="/terms/" config={config} />
+      <SiteHeader currentPath="/terms/" config={config} />
       <main id="main">
         <div className="aih-container">
           <header className="aih-doc-hero" aria-labelledby="aih-hero-title">

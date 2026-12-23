@@ -5,14 +5,14 @@
 // order, set to a measure a reader can hold.
 import type { PageContent } from "../../lib/content";
 import { jsonLd, md } from "../../lib/md";
-import { SiteFooter, SiteHeader } from "../site/SiteChrome";
+import { SiteFooter, SiteHeader, type ChromeConfig } from "../site/SiteChrome";
 
-type PageProps = { route: { path?: string }; content: PageContent; config: unknown };
+type PageProps = { route: { path?: string }; content: PageContent; config: ChromeConfig };
 
 export default function PrivacyPage({ content, config }: PageProps) {
   return (
     <>
-      <SiteHeader path="/privacy/" config={config} />
+      <SiteHeader currentPath="/privacy/" config={config} />
       <main id="main">
         <div className="aih-container">
           <header className="aih-doc-hero" aria-labelledby="aih-hero-title">

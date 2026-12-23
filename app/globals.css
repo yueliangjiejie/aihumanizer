@@ -470,6 +470,9 @@ body {
 .aih-span4 {
   grid-column: span 4;
 }
+.aih-span5 {
+  grid-column: span 5;
+}
 .aih-span12 {
   grid-column: 1 / -1;
 }
@@ -533,6 +536,9 @@ body {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 16px;
+}
+.aih-sample-panes {
+  grid-template-columns: repeat(2, 1fr);
 }
 .aih-card {
   background: var(--surface);
@@ -687,10 +693,19 @@ body {
   }
   .aih-menu {
     display: block;
+    margin-left: auto;
+    position: static;
   }
   .aih-header-row {
     gap: 14px;
     min-height: 60px;
+    position: relative;
+  }
+  .aih-menu-sheet {
+    left: 0;
+    right: 0;
+    min-width: 0;
+    top: calc(100% + 8px);
   }
   .aih-logo img {
     height: 26px;
@@ -855,6 +870,15 @@ body {
 }
 .aih-plan-cta .aih-action {
   width: 100%;
+}
+.aih-plan-soon {
+  margin: 0;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-muted);
 }
 .aih-action--secondary {
   background: var(--surface);
@@ -1030,4 +1054,41 @@ body {
   .aih-plans {
     grid-template-columns: 1fr;
   }
+}
+
+/* Sample block under the desk — the rewriter's real output, set below the tool
+   so the result area itself stays empty until the visitor runs their own text. */
+.aih-sample {
+  margin-top: 28px;
+}
+.aih-sample-badge {
+  margin: 0 0 12px;
+  font-weight: 600;
+  font-size: 14px;
+}
+.aih-sample-pane {
+  margin: 0;
+}
+.aih-sample-pane figcaption {
+  font-weight: 600;
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.aih-sample-pane p {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+}
+.aih-sample-note {
+  margin: 14px 0 0;
+  font-size: 14px;
+  line-height: 1.5;
+  max-width: 70ch;
+}
+.aih-sample-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 16px;
+  margin-top: 10px;
 }

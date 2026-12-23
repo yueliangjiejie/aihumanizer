@@ -2,13 +2,12 @@
 // The pricing page's plan columns and the billing toggle they answer to.
 // Three columns: Free, Pro (the recurring plan, whose monthly and yearly
 // variants both live in the HTML — the toggle only switches which one shows,
-// price, body and checkout action together), and the one-time Word Pack.
-// The contract has no intro offer, so the entry offer is Pro monthly; the
-// recommended card carries the accent border and the one filled button.
+// price and body together), and the one-time Word Pack. The site launches
+// free first (free_first_entry_points), so the paid cards stay priced cards
+// and carry the honest salesClosed note where a pay control would be.
 import { useState } from "react";
 
 import type { UiStrings } from "../../lib/ui-strings";
-import CheckoutCta from "./CheckoutCta";
 
 type PlanItem = { title: string; body: string };
 type CtaSpec = { label: string; href: string; product?: string; action?: string };
@@ -50,12 +49,8 @@ export default function PricingPlans({
   const [freeItem, proItem, yearlyItem, packItem] = items;
 
   const freeCta = ctas.find((cta) => !cta.product) ?? ctas[0];
-  const proCta = ctas.find((cta) => cta.product === "pro");
-  const yearlyCta = ctas.find((cta) => cta.product === "pro-annual");
-  const packCta = ctas.find((cta) => cta.product === "pack-25k");
 
-  const complete = Boolean(freeItem && proItem && yearlyItem && packItem && freeCta && proCta && yearlyCta && packCta);
-  if (!complete) {
+  if (!freeItem || !proItem || !yearlyItem || !packItem || !freeCta) {
     return (
       <section id="plans" className="aih-block aih-span12">
         <h2>{title}</h2>
@@ -113,12 +108,7 @@ export default function PricingPlans({
               </p>
               <p className="aih-plan-body">{pro.lead || pro.rest}</p>
               <div className="aih-plan-cta">
-                <CheckoutCta
-                  product={proCta.product ?? "pro"}
-                  label={proCta.label}
-                  className="aih-action"
-                  strings={{ salesClosed: t.salesClosed }}
-                />
+                <p className="aih-plan-soon" role="status">{t.salesClosed}</p>
               </div>
             </div>
             <div hidden={billing !== "yearly"}>
@@ -130,12 +120,7 @@ export default function PricingPlans({
               {yearly.note ? <p className="aih-plan-note">{yearly.note}</p> : null}
               <p className="aih-plan-body">{yearly.lead || yearly.rest}</p>
               <div className="aih-plan-cta">
-                <CheckoutCta
-                  product={yearlyCta.product ?? "pro-annual"}
-                  label={yearlyCta.label}
-                  className="aih-action"
-                  strings={{ salesClosed: t.salesClosed }}
-                />
+                <p className="aih-plan-soon" role="status">{t.salesClosed}</p>
               </div>
             </div>
           </article>
@@ -147,12 +132,7 @@ export default function PricingPlans({
             </p>
             <p className="aih-plan-body">{pack.lead || pack.rest}</p>
             <div className="aih-plan-cta">
-              <CheckoutCta
-                product={packCta.product ?? "pack-25k"}
-                label={packCta.label}
-                className="aih-action aih-action--secondary"
-                strings={{ salesClosed: t.salesClosed }}
-              />
+              <p className="aih-plan-soon" role="status">{t.salesClosed}</p>
             </div>
           </article>
         </div>

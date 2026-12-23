@@ -214,7 +214,7 @@ function splitOverlong(sentence: string): string[] {
   if (words.length <= 32) return [sentence];
   const cut = Math.max(sentence.lastIndexOf(", and "), sentence.lastIndexOf(" but "), sentence.lastIndexOf("; "));
   if (cut < sentence.length * 0.3 || cut < 0) return [sentence];
-  const head = sentence.slice(0, cut).trim();
+  let head = sentence.slice(0, cut).trim();
   let tail = sentence.slice(cut).replace(/^[,;]\s*(and\s+|but\s+)?/i, "").trim();
   if (!tail) return [sentence];
   tail = tail.replace(/[.!?]$/, ".");

@@ -5,16 +5,16 @@
 // content file's own order.
 import type { PageContent } from "../../lib/content";
 import { jsonLd, md } from "../../lib/md";
-import { SiteFooter, SiteHeader } from "../site/SiteChrome";
+import { SiteFooter, SiteHeader, type ChromeConfig } from "../site/SiteChrome";
 
-type PageProps = { route: { path?: string }; content: PageContent; config: unknown };
+type PageProps = { route: { path?: string }; content: PageContent; config: ChromeConfig };
 
 type Item = { title: string; body: string };
 
 export default function RefundPage({ content, config }: PageProps) {
   return (
     <>
-      <SiteHeader path="/refund/" config={config} />
+      <SiteHeader currentPath="/refund/" config={config} />
       <main id="main">
         <div className="aih-container">
           <header className="aih-doc-hero" aria-labelledby="aih-hero-title">

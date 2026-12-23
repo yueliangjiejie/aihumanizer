@@ -7,10 +7,10 @@ import { Fragment } from "react";
 import type { PageContent } from "../../lib/content";
 import { jsonLd, md } from "../../lib/md";
 import { uiStringsFor } from "../../lib/ui-strings";
-import { SiteFooter, SiteHeader } from "../site/SiteChrome";
+import { SiteFooter, SiteHeader, type ChromeConfig } from "../site/SiteChrome";
 import HumanizeTool from "./HumanizeTool";
 
-type PageProps = { route: { path?: string }; content: PageContent; config: unknown };
+type PageProps = { route: { path?: string }; content: PageContent; config: ChromeConfig };
 
 type StepItem = { title: string; body: string };
 
@@ -25,7 +25,7 @@ export default function HomePage({ content, config }: PageProps) {
   const contentCta = content.ctas && content.ctas.length > 0 ? content.ctas[0] : null;
   return (
     <>
-      <SiteHeader path="/" config={config} />
+      <SiteHeader currentPath="/" config={config} />
       <main id="main">
         <div className="aih-container">
           <section className="aih-hero" aria-labelledby="aih-hero-title">
@@ -47,7 +47,7 @@ export default function HomePage({ content, config }: PageProps) {
               if (section.id === "how-it-works") {
                 const steps = stepsOf(section);
                 return (
-                  <section key="how-it-works" id="how-it-works" className="aih-block aih-span4 aih-steps">
+                  <section key="how-it-works" id="how-it-works" className="aih-block aih-span5 aih-steps">
                     <h2>{section.title}</h2>
                     <p className="aih-prose-intro">{renderCopy(section.body)}</p>
                     <ol className="aih-steps-list">

@@ -1,16 +1,16 @@
 // The pricing page: h1, then the approved sections in their array order —
 // the billing toggle and the three plan columns (the client PricingPlans),
 // the comparison table, the payment trust note, and the billing FAQ. Every
-// word renders from the content prop; the checkout buttons go to this site's
-// own /api/pay/checkout with the tier each card sells.
+// word renders from the content prop. Free-first launch: the paid cards
+// state honestly that checkout isn't open yet instead of showing a control.
 import { Fragment } from "react";
 import type { PageContent } from "../../lib/content";
 import { jsonLd, md } from "../../lib/md";
 import { uiStringsFor } from "../../lib/ui-strings";
-import { SiteFooter, SiteHeader } from "../site/SiteChrome";
+import { SiteFooter, SiteHeader, type ChromeConfig } from "../site/SiteChrome";
 import PricingPlans from "./PricingPlans";
 
-type PageProps = { route: { path?: string }; content: PageContent; config: unknown };
+type PageProps = { route: { path?: string }; content: PageContent; config: ChromeConfig };
 type PlanItem = { title: string; body: string };
 type CtaSpec = { label: string; href: string; product?: string; action?: string };
 type TableSpec = { caption?: string; columns?: string[]; rows?: { cells: string[] }[]; lastCheckedAt?: string };
@@ -26,7 +26,7 @@ export default function PricingPage({ content, config }: PageProps) {
 
   return (
     <>
-      <SiteHeader path="/pricing/" config={config} />
+      <SiteHeader currentPath="/pricing/" config={config} />
       <main id="main">
         <div className="aih-container">
           <section className="aih-hero" aria-labelledby="pricing-title">

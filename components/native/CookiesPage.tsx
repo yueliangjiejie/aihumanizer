@@ -3,14 +3,14 @@
 // No call to action is approved for this page, so none is drawn.
 import type { PageContent } from "../../lib/content";
 import { jsonLd, md } from "../../lib/md";
-import { SiteFooter, SiteHeader } from "../site/SiteChrome";
+import { SiteFooter, SiteHeader, type ChromeConfig } from "../site/SiteChrome";
 
-type PageProps = { route: { path?: string }; content: PageContent; config: unknown };
+type PageProps = { route: { path?: string }; content: PageContent; config: ChromeConfig };
 
 export default function CookiesPage({ content, config }: PageProps) {
   return (
     <>
-      <SiteHeader path="/cookies/" config={config} />
+      <SiteHeader currentPath="/cookies/" config={config} />
       <main id="main">
         <div className="aih-container">
           <header className="aih-doc-hero" aria-labelledby="aih-hero-title">

@@ -7,10 +7,15 @@
 import { useEffect, useId, useRef, useState, type ReactNode } from "react";
 import { countWords, diffWords, humanizeDraft, MAX_WORDS, MIN_WORDS } from "../../lib/humanize";
 import type { UiStrings } from "../../lib/ui-strings";
+import { SAMPLE_DRAFT } from "../../lib/sample-draft";
 
 type Phase = "idle" | "working" | "success" | "error";
 
 const sleep = (ms: number) => new Promise<void>((resolve) => window.setTimeout(resolve, ms));
+
+// The sample card's output is the real rewriter's own result for the sample
+// draft, computed once — the tool's actual outcome, never a hand-written one.
+const SAMPLE_OUTPUT = humanizeDraft(SAMPLE_DRAFT);
 
 export default function HumanizeTool({ strings: t }: { strings: UiStrings }) {
   const [draft, setDraft] = useState("");
@@ -21,6 +26,7 @@ export default function HumanizeTool({ strings: t }: { strings: UiStrings }) {
   const [error, setError] = useState<string | null>(null);
   const [errorKind, setErrorKind] = useState<"too_short" | "too_long" | "runtime">("runtime");
   const [copied, setCopied] = useState(false);
+  const [sampleSaved, setSampleSaved] = useState<string | null>(null);
   const runId = useRef(0);
   const resultBox = useRef<HTMLDivElement | null>(null);
   const draftBox = useRef<HTMLTextAreaElement | null>(null);
@@ -126,11 +132,38 @@ export default function HumanizeTool({ strings: t }: { strings: UiStrings }) {
     setPhase("idle");
   }
 
+  function clearRun() {
+    runId.current += 1;
+    setResult(null);
+    setMarks([]);
+    setError(null);
+    setProgress(0);
+    setPhase("idle");
+  }
+
+  function loadSample() {
+    if (phase === "working") return;
+    if (draft.trim().length > 0) {
+      if (!window.confirm(t.sampleReplace)) return;
+      setSampleSaved(draft);
+    }
+    clearRun();
+    setDraft(SAMPLE_DRAFT);
+    draftBox.current?.focus();
+  }
+
+  function restoreSaved() {
+    if (sampleSaved === null) return;
+    clearRun();
+    setDraft(sampleSaved);
+    setSampleSaved(null);
+    draftBox.current?.focus();
+  }
+
   const dataState =
     phase === "working" ? "working" : phase === "success" ? "success" : phase === "error" ? "error" : draft.trim() ? "ready" : "empty";
   const actionLabel = phase === "working" ? t.actionWorking : ready ? t.actionReady : t.actionNotReady;
-  const hint =
-    phase === "working" ? t.workingLine : ready ? t.draftHint : words > MAX_WORDS ? t.errTooLong : t.draftHint;
+  const hint = ready ? t.draftHint : words > MAX_WORDS ? t.errTooLong : t.draftHint;
 
   return (
     <section id="desk" aria-label={t.deskTitle}>
@@ -173,6 +206,16 @@ export default function HumanizeTool({ strings: t }: { strings: UiStrings }) {
           spellCheck={false}
         />
         <p className="aih-hint">{hint}</p>
+        <div className="aih-sample-actions">
+          <button type="button" className="aih-secondary-link" onClick={loadSample}>
+            {t.sampleTry}
+          </button>
+          {sampleSaved !== null ? (
+            <button type="button" className="aih-secondary-link" onClick={restoreSaved}>
+              {t.sampleRestore}
+            </button>
+          ) : null}
+        </div>
         <div className="aih-action-row">
           <button
             type="submit"
@@ -234,12 +277,26 @@ export default function HumanizeTool({ strings: t }: { strings: UiStrings }) {
           </div>
         ) : null}
         <p className="aih-strip">
-          <span className="aih-strip-badge">{t.stripFree}</span>
-          <span>{t.stripDevice}</span>
-          <span>{t.stripPrivate}</span>
+          <span className="aih-strip-badge">{t.stripFree}</span>{" "}
+          <span>{t.stripDevice}</span>{" "}
+          <span>{t.stripPrivate}</span>{" "}
           <span>{t.stripLimit}</span>
         </p>
       </form>
+      <aside className="aih-sample" data-shipsite-sample aria-label={t.sampleBadge}>
+        <p className="aih-sample-badge">{t.sampleBadge}</p>
+        <div className="aih-cards aih-sample-panes">
+          <figure className="aih-card aih-sample-pane">
+            <figcaption>{t.sampleInputHeading}</figcaption>
+            <p>{SAMPLE_DRAFT}</p>
+          </figure>
+          <figure className="aih-card aih-sample-pane">
+            <figcaption>{t.sampleOutputHeading}</figcaption>
+            <p>{SAMPLE_OUTPUT.output}</p>
+          </figure>
+        </div>
+        <p className="aih-sample-note">{t.sampleNote}</p>
+      </aside>
     </section>
   );
 }

@@ -4,10 +4,10 @@
 import type { PageContent } from "../../lib/content";
 import { jsonLd, md } from "../../lib/md";
 import { uiStringsFor } from "../../lib/ui-strings";
-import { SiteFooter, SiteHeader } from "../site/SiteChrome";
+import { SiteFooter, SiteHeader, type ChromeConfig } from "../site/SiteChrome";
 import ContactForm, { type ContactStrings } from "./ContactForm";
 
-type PageProps = { route: { path?: string }; content: PageContent; config: unknown };
+type PageProps = { route: { path?: string }; content: PageContent; config: ChromeConfig };
 type CtaSpec = { label: string; href: string; primary?: boolean };
 
 export default function ContactPage({ content, config }: PageProps) {
@@ -40,7 +40,7 @@ export default function ContactPage({ content, config }: PageProps) {
 
   return (
     <>
-      <SiteHeader path="/contact/" config={config} />
+      <SiteHeader currentPath="/contact/" config={config} />
       <main id="main">
         <div className="aih-container">
           <section className="aih-hero" aria-labelledby="contact-title">

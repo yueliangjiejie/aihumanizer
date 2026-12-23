@@ -1,52 +1,50 @@
+"use client";
 // The site's chrome: wordmark, nav, and footer, one look on every page.
 // Free-first launch (owner-accounts.md, free_first_entry_points): no sign-in
-// or checkout control anywhere yet — those appear only when the owner's
-// Google client and payment keys are connected and the site's config turns
-// them on. Every published page stays reachable from the nav and the footer.
+// or pay control anywhere yet — those appear only when the owner's Google
+// client and payment keys are connected and the site's config turns them on.
+// Every published page stays reachable from the nav and the footer.
+import { usePathname } from "next/navigation";
 import { SiteEvents } from "../SiteEvents";
 import { uiStringsFor } from "../../lib/ui-strings";
 
 export type ChromeNavEntry = { label: string; href: string };
 export type ChromeFooterGroup = { title: string; links: ChromeNavEntry[] };
 
-type ChromeConfig = {
+export type ChromeConfig = {
   brandName?: string;
-  brandLogo?: string;
+  brandLogo?: string | null;
   nav?: ChromeNavEntry[];
   footerGroups?: ChromeFooterGroup[];
-  footerNote?: string;
+  footerNote?: string | null;
 };
 
-function configOf(config: unknown): ChromeConfig {
-  if (config && typeof config === "object") return config as ChromeConfig;
-  return {};
-}
-
-export function SiteHeader({ path, config }: { path: string; config: unknown }) {
-  const cfg = configOf(config);
+export function SiteHeader({ currentPath, config }: { currentPath?: string; config: ChromeConfig }) {
   const t = uiStringsFor("en");
-  const name = cfg.brandName ?? "Aihumanizer";
-  const nav = Array.isArray(cfg.nav) ? cfg.nav : [];
+  const pathname = usePathname();
+  const name = config.brandName ?? "Aihumanizer";
+  const nav = Array.isArray(config.nav) ? config.nav : [];
+  const current = currentPath ?? pathname ?? "";
   return (
     <>
       <a className="aih-skip" href="#main">{t.skipToContent}</a>
       <header className="aih-header">
         <div className="aih-container aih-header-row">
           <a className="aih-logo" href="/" aria-label={`${name} — home`}>
-            {cfg.brandLogo
-              ? <img src={cfg.brandLogo} alt="" width={158} height={33} />
+            {config.brandLogo
+              ? <img className="brand-logo" src={config.brandLogo} alt="" width={158} height={33} />
               : <span className="aih-brand-name">{name}</span>}
           </a>
           <nav className="aih-nav" aria-label="Primary">
             {nav.map((entry) => (
-              <a key={entry.href} href={entry.href} aria-current={path === entry.href ? "page" : undefined}>{entry.label}</a>
+              <a key={entry.href} href={entry.href} aria-current={current === entry.href ? "page" : undefined}>{entry.label}</a>
             ))}
           </nav>
           <details className="aih-menu">
             <summary><span aria-hidden="true">☰</span>{t.menu}</summary>
             <div className="aih-menu-sheet">
               {nav.map((entry) => (
-                <a key={entry.href} href={entry.href} aria-current={path === entry.href ? "page" : undefined}>{entry.label}</a>
+                <a key={entry.href} href={entry.href} aria-current={current === entry.href ? "page" : undefined}>{entry.label}</a>
               ))}
             </div>
           </details>
@@ -57,10 +55,9 @@ export function SiteHeader({ path, config }: { path: string; config: unknown }) 
   );
 }
 
-export function SiteFooter({ config }: { config: unknown }) {
-  const cfg = configOf(config);
-  const name = cfg.brandName ?? "Aihumanizer";
-  const groups = Array.isArray(cfg.footerGroups) ? cfg.footerGroups : [];
+export function SiteFooter({ config }: { config: ChromeConfig }) {
+  const name = config.brandName ?? "Aihumanizer";
+  const groups = Array.isArray(config.footerGroups) ? config.footerGroups : [];
   return (
     <footer className="aih-footer">
       <div className="aih-container aih-footer-grid">
@@ -76,8 +73,8 @@ export function SiteFooter({ config }: { config: unknown }) {
           </nav>
         ))}
       </div>
-      {cfg.footerNote ? (
-        <div className="aih-container aih-smallprint"><p>{cfg.footerNote}</p></div>
+      {config.footerNote ? (
+        <div className="aih-container aih-smallprint"><p>{config.footerNote}</p></div>
       ) : null}
     </footer>
   );

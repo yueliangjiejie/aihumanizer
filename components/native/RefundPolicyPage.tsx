@@ -4,14 +4,14 @@
 // the verb this page is about.
 import type { PageContent } from "../../lib/content";
 import { jsonLd, md } from "../../lib/md";
-import { SiteFooter, SiteHeader } from "../site/SiteChrome";
+import { SiteFooter, SiteHeader, type ChromeConfig } from "../site/SiteChrome";
 
-type PageProps = { route: { path?: string }; content: PageContent; config: unknown };
+type PageProps = { route: { path?: string }; content: PageContent; config: ChromeConfig };
 
 export default function RefundPolicyPage({ content, config }: PageProps) {
   return (
     <>
-      <SiteHeader path="/refund-policy/" config={config} />
+      <SiteHeader currentPath="/refund-policy/" config={config} />
       <main id="main">
         <div className="aih-container">
           <header className="aih-doc-hero" aria-labelledby="aih-hero-title">
