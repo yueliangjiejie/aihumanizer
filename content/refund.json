@@ -1,0 +1,49 @@
+{
+  "title": "Request a Refund – Aihumanizer",
+  "description": "Start a refund or billing-correction request for an Aihumanizer purchase: what to include in the message and what happens next.",
+  "h1": "Request a Refund",
+  "heroText": "This page collects what a refund request needs, so it can be answered in one round. Requests go through the contact form; the policy behind them is on the refund policy page.",
+  "ctas": [
+    {
+      "label": "Open the contact form",
+      "href": "/contact/",
+      "primary": true
+    },
+    {
+      "label": "Read the refund policy",
+      "href": "/refund-policy/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "what-to-include",
+      "title": "What to include",
+      "body": "Three details let the request be actioned immediately, without follow-up messages:",
+      "items": [
+        {
+          "title": "The email you paid with",
+          "body": "The purchase is found by this address, so use the one on the receipt."
+        },
+        {
+          "title": "The date and amount",
+          "body": "The date of the charge and roughly what it was: a Pro renewal, a first subscription, or a 25,000 Word Pack."
+        },
+        {
+          "title": "What you are asking for",
+          "body": "A full refund, a correction of a double charge, or the cancellation of a renewal you did not want. Say which."
+        }
+      ]
+    },
+    {
+      "id": "after-you-send",
+      "title": "What happens next",
+      "body": "The owner reads the request and replies through the same form, usually with the decision in that first reply. An approved refund is issued back to the card that paid, through the payment processor. Nothing on this page needs an account: if you no longer have the receipt email, the charge date and amount on your card statement are enough."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Request a Refund – Aihumanizer"
+  }
+}

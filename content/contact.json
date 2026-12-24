@@ -1,0 +1,55 @@
+{
+  "title": "Contact Aihumanizer",
+  "description": "Write to Aihumanizer about a rewrite result, a missing feature, a billing question or a privacy request. The contact form reaches the site's owner directly.",
+  "h1": "Contact Aihumanizer",
+  "heroText": "Aihumanizer is run by its owner, and every message through the form below reaches that owner directly. Tell us what you need — a rewrite result that looks wrong, a feature you miss, a billing question, or a privacy request — and include the details listed in each section so your message can be acted on without a follow-up round.",
+  "ctas": [
+    {
+      "label": "Write to the owner",
+      "href": "/contact/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "wrong-result",
+      "title": "A rewrite result looks wrong",
+      "body": "If the tool changed the meaning of your text, broke a sentence, or output something you did not expect, send it in. Include the exact text you pasted in, whether you used the free in-browser rewrite or a cloud rewrite from your plan, and the result you expected instead. With the input in hand the rewrite can be checked and fixed line by line."
+    },
+    {
+      "id": "billing",
+      "title": "Billing and plan questions",
+      "body": "Questions about a Pro subscription, the 25,000 Word Pack, a charge on your card, or how your cloud rewrite allowance works all come here. Include the email address you paid with and roughly when the charge happened. Most billing answers are already on the pricing page, so check there first if you only want the numbers.",
+      "items": [
+        {
+          "title": "Before you write",
+          "body": "The pricing page lists every plan, price and allowance. The refund policy page explains cancelling and refunds."
+        }
+      ]
+    },
+    {
+      "id": "privacy-requests",
+      "title": "Privacy and deletion requests",
+      "body": "If you want to know what data is held about you or want it deleted, say so in the form and include the email address tied to your purchase. What the tool stores and what it never uploads is described on the privacy policy page, so read that first if you want the general picture."
+    },
+    {
+      "id": "what-we-cannot-help",
+      "title": "What we cannot help with",
+      "body": "The tool rewrites text so it reads like natural human writing. It cannot verify facts in your draft, guarantee how any AI detector will score a given text, or write your document for you. Requests to detect whether a specific third-party text was AI-written are outside what this site does."
+    },
+    {
+      "id": "what-to-expect",
+      "title": "What happens after you send",
+      "body": "The form lands in the site's own mailbox, so there is no ticket queue between you and the owner. Messages are read in the order they arrive, and you will get a reply from the same form. Nothing else is asked of you: no account is needed to write in, the same way no sign-up is needed to humanize AI text free in the browser."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    "name": "Contact Aihumanizer",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Aihumanizer"
+    }
+  }
+}

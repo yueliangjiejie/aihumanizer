@@ -1,0 +1,44 @@
+{
+  "title": "Refund & Cancellation Policy – Aihumanizer",
+  "description": "How cancelling a Pro plan works and how to request a refund: cancel anytime, keep access to the end of the paid period, and Word Pack rewrites never expire.",
+  "h1": "Refund & Cancellation Policy",
+  "heroText": "You can cancel a Pro plan at any time, and a refund request starts with one message through the contact form. This page says exactly what cancelling does, what happens to allowances you have already paid for, and how refunds are handled.",
+  "ctas": [
+    {
+      "label": "Request a refund",
+      "href": "/refund/",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "cancelling",
+      "title": "Cancelling a Pro plan",
+      "body": "Cancel whenever you like; there is no minimum term. Cancelling stops the next renewal only. Your plan stays active until the end of the period you already paid for, so any cloud rewrites left in that month's allowance can still be used until it ends."
+    },
+    {
+      "id": "packs",
+      "title": "Word Packs",
+      "body": "The 25,000 Word Pack is a one-time purchase, and its cloud rewrites never expire, so there is no subscription to cancel. Because the rewrites stay usable indefinitely, a pack is not refunded on the grounds of running out of time."
+    },
+    {
+      "id": "refund-requests",
+      "title": "How to request a refund",
+      "body": "Send a refund request through the contact form with the email address you paid with and the date of the charge. The owner reads every request personally and replies with the decision. Card charges are processed by a payment provider, so an approved refund is issued back to the card you paid with. Because the tool can be tried free in the browser with no account before you pay anything, purchases are expected to be informed ones — that is also why there is no fixed money-back window promised here. A request made shortly after a charge, with little or none of the paid allowance used, is the clearest case to grant; each case is judged on its own facts and you get a written answer either way."
+    },
+    {
+      "id": "chargebacks",
+      "title": "Before disputing a charge",
+      "body": "A message through the contact form resolves faster than a card dispute, which takes weeks and is decided by your bank. If you believe a charge is wrong — a double charge, a renewal you thought you had cancelled — describe it in the form and it will be corrected or refunded."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund & Cancellation Policy – Aihumanizer",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Aihumanizer"
+    }
+  }
+}

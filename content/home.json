@@ -1,0 +1,194 @@
+{
+  "title": "AI Humanizer – Humanize AI Text Online, Free, No Sign Up",
+  "description": "Paste AI text and get a natural rewrite in your browser. This free AI humanizer needs no sign up, never uploads your text, and limits each run to about 1,000 words.",
+  "h1": "AI Humanizer",
+  "heroText": "",
+  "ctas": [
+    {
+      "label": "Get faster cloud rewrites",
+      "href": "/pricing/",
+      "primary": false
+    }
+  ],
+  "sections": [
+    {
+      "id": "answer",
+      "title": "What this tool does",
+      "body": "Aihumanizer is a free AI humanizer that rewrites AI-generated English so it reads the way a person writes. It runs right in your browser with free no sign up access: paste your draft, press rewrite, and copy the result. Your text never leaves your device, and there is no usage counter to watch. The trade-off is honest: the on-device model handles up to 1,000 words per run and takes a little longer than a server. If you rewrite long drafts every week, the paid cloud plan on [our pricing page](/pricing/) finishes in seconds and reads more natural. Nothing about that changes the free result — it stays yours to copy, in full."
+    },
+    {
+      "id": "how-it-works",
+      "title": "How it works",
+      "body": "Four steps, no account, no upload. The whole rewrite happens on your device, so you can use it offline once the page has loaded.",
+      "steps": [
+        {
+          "title": "Paste your AI draft",
+          "body": "Paste up to 1,000 words — an essay, an article, an email or a report. Longer text is best split into sections."
+        },
+        {
+          "title": "Rewrite in your browser",
+          "body": "The on-device model rephrases sentence by sentence, working to preserve original meaning rather than swap synonyms at random. It is an ai text humanizer, not a thesaurus: structure, facts and your own terms stay intact."
+        },
+        {
+          "title": "Compare side by side",
+          "body": "The original and the rewritten version sit next to each other, so you can check every sentence before you accept it. This side by side comparison is where you catch anything the rewrite should not have changed — a number, a name, a citation."
+        },
+        {
+          "title": "Copy the result",
+          "body": "Copy the full rewritten text in one click and paste it wherever you work. No watermark, no export step, no sign-in wall."
+        }
+      ]
+    },
+    {
+      "id": "use-cases",
+      "title": "What people rewrite with it",
+      "body": "The job is always the same — turn machine-sounding English into text that reads naturally — but the drafts differ. These are the three we built it around.",
+      "items": [
+        {
+          "title": "Essays and papers",
+          "body": "A draft from an AI assistant usually sounds stiff and repetitive. A humanizer pass keeps your argument and sources while varying sentence length and word choice the way a student writer does."
+        },
+        {
+          "title": "Articles and blog posts",
+          "body": "Content writers use it as a paraphrasing tool for second drafts: same outline, same facts, phrasing that no longer patterns like generated text."
+        },
+        {
+          "title": "Emails and applications",
+          "body": "Cover letters and outreach emails written by AI share a recognizable rhythm. A quick rewrite makes them sound like they came from you."
+        }
+      ]
+    },
+    {
+      "id": "limitations",
+      "title": "What the free version does not do",
+      "body": "Stating the limits plainly is part of the product. The on-device model is smaller than a cloud one, and that shows in three ways.",
+          "items": [
+            {
+              "title": "Speed on long text",
+              "body": "A 1,000-word rewrite works through your draft sentence by sentence, which takes a few seconds of visible progress. Shorter text is faster."
+            },
+        {
+          "title": "Style ceiling",
+          "body": "The result is clean and natural but plain. Where a sentence needs real flair, you may still edit it yourself."
+        },
+        {
+          "title": "No detector claims",
+          "body": "Detectors such as GPTZero keep changing, and we make no claim about beating any of them. What we publish about quality will come from our own monthly tests, not marketing numbers."
+        }
+      ]
+    },
+    {
+      "id": "closing",
+      "title": "Ready when you are",
+      "body": "Paste your draft above and see the rewrite for yourself — free, private, and no account involved."
+    }
+  ],
+  "faq": [
+    {
+      "question": "Does it work for languages other than English?",
+      "answer": "The tool is built and tested for English drafts. Other languages are not blocked, but we have not measured rewrite quality on them, so we do not claim it. If your work is mostly in another language, treat the result as a first draft to check sentence by sentence."
+    },
+    {
+      "question": "Have you tested the output against AI detectors?",
+      "answer": "Not yet, and we will not quote a pass rate we have not measured ourselves. Before we publish any detector-related numbers, we run a repeatable benchmark with a fixed test set and show the date and method. Until then, every claim on this site is about readability and meaning, not detection scores."
+    },
+    {
+      "question": "Will the rewrite keep my citations and formatting?",
+      "answer": "The rewrite works on plain prose, so citation markers, headings and lists can shift. Paste the body text, rewrite it, then re-check citations and structure against your original in the side-by-side view before you copy."
+    },
+    {
+      "question": "Is my text used to train any model?",
+      "answer": "No. The free rewrite runs entirely in your browser and nothing is sent anywhere. The paid cloud option sends your input to our server only to produce that one rewrite. Our [privacy policy](/privacy/) spells out both cases."
+    },
+    {
+      "question": "Do I need to pay or register to use this?",
+      "answer": "No. The tool on this page is the full free product: no account, no daily cap, no watermark. Paying only buys the faster, higher-quality cloud plan described on [the pricing page](/pricing/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Aihumanizer",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "Organization",
+        "name": "Aihumanizer",
+        "url": "https://site.example/"
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "Aihumanizer",
+        "applicationCategory": "UtilitiesApplication",
+        "operatingSystem": "Web browser",
+        "offers": [
+          {
+            "@type": "Offer",
+            "price": "0",
+            "priceCurrency": "USD",
+            "description": "Free on-device rewriting, no sign-up"
+          },
+          {
+            "@type": "Offer",
+            "price": "7",
+            "priceCurrency": "USD",
+            "description": "Pro cloud plan, per month"
+          },
+          {
+            "@type": "Offer",
+            "price": "15",
+            "priceCurrency": "USD",
+            "description": "25,000 Word Pack, one-time"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does it work for languages other than English?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The tool is built and tested for English drafts. Other languages are not blocked, but we have not measured rewrite quality on them."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Have you tested the output against AI detectors?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Not yet, and we will not quote a pass rate we have not measured ourselves. Any detector-related numbers we publish will come from a repeatable benchmark with its date and method shown."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Will the rewrite keep my citations and formatting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The rewrite works on plain prose, so citation markers, headings and lists can shift. Re-check them against your original before you copy."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my text used to train any model?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The free rewrite runs entirely in your browser and nothing is sent anywhere. The paid cloud option sends your input to our server only to produce that one rewrite."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do I need to pay or register to use this?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "No. The tool on this page is the full free product. Paying only buys the faster, higher-quality cloud plan."
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

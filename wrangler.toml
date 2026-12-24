@@ -1,0 +1,88 @@
+name = "aihumanizer"
+main = "worker.mjs"
+compatibility_date = "2026-07-01"
+compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+
+[assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+# An address the site does not have gets the built 404.html with status 404,
+# not an empty body (Mashup Maker's blank 404, 2026-11-24).
+not_found_handling = "404-page"
+
+[observability]
+enabled = true
+
+[version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-5a45b20b-74a-aihumanizer.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_5a45b20b-74a"
+
+# The site's own D1 database (sessions, accounts, orders, contact, events).
+# Declared by name only: Wrangler (>= 4.129) finds or creates it at deploy.
+# Migrations are applied separately:
+#   npx wrangler d1 migrations apply DB --env preview --remote
+#   npx wrangler d1 migrations apply DB --env production --remote
+[[d1_databases]]
+binding = "DB"
+database_name = "aihumanizer-db"
+migrations_dir = "migrations"
+
+[env.preview]
+name = "aihumanizer-preview"
+workers_dev = true
+
+[env.preview.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.preview.observability]
+enabled = true
+
+[env.preview.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.preview.vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-5a45b20b-74a-aihumanizer.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "preview"
+SHIPSITE_PROJECT_ID = "prj_5a45b20b-74a"
+
+# Preview gets its own database so QA's test orders and messages never mix
+# with production data.
+[[env.preview.d1_databases]]
+binding = "DB"
+database_name = "aihumanizer-db-preview"
+migrations_dir = "migrations"
+
+[env.production]
+name = "aihumanizer"
+workers_dev = true
+
+[env.production.assets]
+directory = "dist"
+binding = "ASSETS"
+run_worker_first = true
+not_found_handling = "404-page"
+
+[env.production.observability]
+enabled = true
+
+[env.production.version_metadata]
+binding = "CF_VERSION_METADATA"
+
+[env.production.vars]
+NEXT_PUBLIC_SITE_URL = "https://prj-5a45b20b-74a-aihumanizer.shipsite-preview.dev"
+SHIPSITE_ENVIRONMENT = "production"
+SHIPSITE_PROJECT_ID = "prj_5a45b20b-74a"
+
+[[env.production.d1_databases]]
+binding = "DB"
+database_name = "aihumanizer-db"
+migrations_dir = "migrations"

@@ -1,0 +1,12 @@
+{
+  "available": [
+    "/images/entities/cmp-runtime.svg",
+    "/images/entities/cmp-speed.svg",
+    "/images/entities/cmp-per-run.svg",
+    "/images/entities/cmp-quota.svg",
+    "/images/entities/cmp-priority.svg",
+    "/images/entities/cmp-tone.svg",
+    "/images/entities/cmp-expiry.svg"
+  ],
+  "missing": []
+}

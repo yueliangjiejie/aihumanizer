@@ -1,0 +1,16 @@
+{
+  "name": "Aihumanizer",
+  "short_name": "Aihumanizer",
+  "description": "Humanize AI text free in your browser, no sign up. Paste your draft, get a natural rewrite you can copy, and check the monthly detector benchmark.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#edf0f2",
+  "theme_color": "#edf0f2",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
