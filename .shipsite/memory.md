@@ -8,7 +8,7 @@ One line per entry: `- date · what — why: reason (from where)`.
 An owner decision that relays your words reads `- date · intent — owner's words: "…" — examples, not rules: … — why: …`: your words kept verbatim, the intent in one sentence, and what you named only as an example.
 
 ## Owner decisions
-_(none yet)_
+- 2026-12-24 · Aihumanizer：域名在 Cloudflare 变 active 且无 DNS 冲突之前只做登记核验与准备，不部署、不重试、不建库、不改内容；收款、登录与付费模型保持关闭。 — owner's words: "在域名 active、无 DNS 冲突以前不要发起部署、不要重试旧封包、不要创建数据库或编辑产品内容。不要启用支付、登录或付费模型。" — examples, not rules: 不要重新消耗构建次数来碰运气 — why: 站主 12/24 的明确指示：域名生效前只做基础设施登记核验和准备，收款与付费能力继续关闭。 (from dijiang:turn_732ebabe78b645ccbc03)
 
 ## Never do
 _(none yet)_

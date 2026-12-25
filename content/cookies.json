@@ -1,29 +1,29 @@
 {
   "title": "Cookies on Aihumanizer",
-  "description": "What Aihumanizer stores in your browser: the free rewrite sets no cookies, and signing in to a paid plan uses one session cookie to keep you logged in.",
+  "description": "Browser storage and limited aggregate measurement on the free Aihumanizer website.",
   "h1": "Cookies on Aihumanizer",
-  "heroText": "Aihumanizer keeps cookies to a minimum: the free rewrite sets none at all, and a paid plan uses one session cookie while you are signed in. This page lists everything the site stores in your browser.",
+  "heroText": "The free rewrite works in your browser and does not require an account or a sign-in cookie. We do not store your draft or result in cookies. This page explains the website’s current free-release storage and measurement practices.",
   "ctas": [],
   "sections": [
     {
       "id": "no-cookies-on-free",
-      "title": "The free rewrite sets no cookies",
-      "body": "Using the tool free, with no sign-up, sets no cookies and reads nothing already stored in your browser. Your text stays on your device, so there is nothing to track and nothing to clear."
+      "title": "Free rewriting and page memory",
+      "body": "The free rewriting feature keeps your draft and output in page memory while you use it. It does not need cookies to rewrite text. Refreshing or closing the page clears the tool’s draft and result. If you copy text, the copied result is placed in your device’s clipboard at your request."
     },
     {
-      "id": "session-cookie",
-      "title": "The sign-in session cookie",
-      "body": "Signing in to a paid plan sets one cookie that says you are logged in, so the site can count your monthly cloud allowance without asking you to sign in on every rewrite. It is removed when you sign out or when it expires. Blocking or deleting it does not damage anything: the tool simply asks you to sign in again."
+      "id": "site-measurement",
+      "title": "Website measurement",
+      "body": "We may collect limited aggregate usage events, such as page views and tool outcomes. These events do not contain your draft or rewrite result. The website’s first-party aggregate measurement respects browser Do Not Track and Global Privacy Control signals."
     },
     {
-      "id": "payment-cookies",
-      "title": "During checkout",
-      "body": "Payments happen on the payment provider's own pages, so any cookies there are the provider's, set under its own policy, not this site's. The site does not read them."
+      "id": "future-features",
+      "title": "Sign-in and checkout are not available",
+      "body": "Account sign-in, cloud rewriting and purchases are not available in this initial free release. If those features open in the future, we will update this notice to explain the cookies or browser storage used before enabling them."
     },
     {
       "id": "managing-cookies",
-      "title": "Managing cookies",
-      "body": "Every browser lets you delete cookies or block them per site, in its settings. Deleting the session cookie only signs you out. Questions about anything stored here can go through the contact form."
+      "title": "Your browser controls",
+      "body": "Your browser allows you to manage site storage, cookies and privacy settings. You can clear site storage or enable privacy signals at any time. If you have a question about the website’s practices, please use the [contact form](/contact/)."
     }
   ],
   "schema": {

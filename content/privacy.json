@@ -1,44 +1,39 @@
 {
   "title": "Privacy Policy – Aihumanizer",
-  "description": "How Aihumanizer handles your text: the free rewrite runs in your browser and uploads nothing; a cloud rewrite sends your input to the site's server to produce the result.",
+  "description": "How the free Aihumanizer rewrite processes text on your device, and what limited information the website receives.",
   "h1": "Privacy Policy",
-  "heroText": "This policy explains what happens to your text and your account data on Aihumanizer. The short version: the free rewrite never leaves your browser, and a cloud rewrite sends only the text you paste in to the site's server, which returns the result. The full picture is below.",
+  "heroText": "The free rewrite runs on your own device, in your browser. It does not send drafts or rewrite results to our server for rewriting. This initial release does not offer cloud rewrites, account sign-in, or purchases. This policy covers the free website and its contact form.",
   "ctas": [],
   "sections": [
     {
       "id": "free-lane",
       "title": "The free rewrite stays in your browser",
-      "body": "When you humanize AI text with the free tool, the work runs on your own device, inside your browser. The text you paste in is never uploaded to any server, and no copy of it is kept after you close or refresh the page."
+      "body": "The free tool processes the text you enter in your browser. Your draft and rewrite result are held in the page’s memory while you use the tool; refreshing or closing the page clears them from the tool. Copying a result puts it in your device’s clipboard at your request. Do not paste confidential information unless you are comfortable processing it on your own device."
     },
     {
       "id": "cloud-lane",
-      "title": "Cloud rewrites on a paid plan",
-      "body": "A cloud rewrite from a Pro plan or the Word Pack cannot run on your device, so your input is sent to the site's server, rewritten by a stronger cloud model, and returned to you. Only the text needed for the rewrite is sent. It is used to produce your result and is not sold, shared or added to any training set."
+      "title": "Cloud rewriting and purchases are not open",
+      "body": "Cloud rewriting, sign-in, and paid plans are not available in this initial release. If we introduce them, we will update this policy before opening the feature to explain which data is sent to which service providers, the purpose, retention, access and deletion options, and payment handling."
     },
     {
-      "id": "account-data",
-      "title": "Account and payment data",
-      "body": "Buying a plan creates an account so your monthly cloud allowance can be counted. That account holds your email address and your plan status. Payments are handled by a payment processor, not on this site: card details go to the processor and never reach the site's own database."
+      "id": "site-measurement",
+      "title": "Website operation and usage information",
+      "body": "The website may receive ordinary technical information needed to serve pages, and limited usage events such as the page visited, a tool starting or finishing, an error category, and export actions. Our free rewriting tool does not include your draft or rewritten result in these measurement events. The site uses aggregate measurement and respects browser Do Not Track and Global Privacy Control signals for its first-party measurement. Some visual assets, such as web fonts, may be provided by an external service that receives ordinary connection information when your browser loads them. The free rewrite does not send your draft or result to those services."
+    },
+    {
+      "id": "contact-data",
+      "title": "If you contact us",
+      "body": "If you choose to use the contact form, the information you enter there is sent to us so we can respond to your request. Do not include private text or documents unless necessary to explain the issue."
     },
     {
       "id": "cookies",
-      "title": "Cookies",
-      "body": "The free tool needs no cookies and sets none. Signing in to a paid plan uses a session cookie so the site can keep you logged in and count your allowance. Details are on the cookies page."
-    },
-    {
-      "id": "how-rewriting-works",
-      "title": "How the rewriting changes your text",
-      "body": "The tool works on the two signals AI detectors read: perplexity (how predictable each word is) and burstiness (how much sentence length and rhythm vary). It varies sentence structure and word choice while working to preserve original meaning, so the result reads as natural writing rather than as uniform machine output. This happens to your text alone; nothing about you is inferred or recorded."
+      "title": "Browser storage and cookies",
+      "body": "The free rewriting feature does not require an account or a sign-in cookie. For further details about browser storage, usage measurement and your controls, see the [cookies page](/cookies/)."
     },
     {
       "id": "your-rights",
       "title": "Your choices and requests",
-      "body": "You can use the free tool without giving any personal data at all. To ask what data is held about your account, or to have it deleted, write through the contact form with the email address tied to your purchase, and it will be actioned as described there."
-    },
-    {
-      "id": "your-files",
-      "title": "Your Files",
-      "body": "Files processed in the cloud are uploaded to the operator's own storage. The switch beside the upload control is on by default: while it is on, a file is kept for at most 7 days, used only to test and improve this tool's quality, shared with no one else, and then deleted automatically with the deletion checked; with it off, the file is deleted as soon as the job finishes. Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "body": "You may use the free rewriting feature without registering. If you have questions about contact information or other information the website holds about you, or wish to request access, correction or deletion, please use the [contact form](/contact/). We will respond to the request as appropriate."
     }
   ],
   "schema": {

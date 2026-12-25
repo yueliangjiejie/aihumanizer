@@ -66,6 +66,7 @@ migrations_dir = "migrations"
 [env.production]
 name = "aihumanizer"
 workers_dev = true
+routes = [{ pattern = "aihumanizer.info", custom_domain = true }]
 
 [env.production.assets]
 directory = "dist"
